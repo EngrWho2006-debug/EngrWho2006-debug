@@ -12,7 +12,15 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Code+with+curiosity.+Build+with+purpose." alt="Typing SVG" />
 </p>
 
----
+<h2 align="center">
+  <span style="color:red">R</span>
+  <span style="color:orange">A</span>
+  <span style="color:yellow">I</span>
+  <span style="color:green">N</span>
+  <span style="color:blue">B</span>
+  <span style="color:purple">O</span>
+  <span style="color:pink">W</span>
+</h2>
 
 ##### Introduction
 
