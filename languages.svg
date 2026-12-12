@@ -13,22 +13,22 @@ fill="white">
 Top Languages
 </text>
 
-    <path d="M 250 230 L 250.00 80.00 A 150 150 0 1 1 244.05 80.12 Z"
+    <path d="M 250 230 L 250.00 80.00 A 150 150 0 1 1 242.87 80.17 Z"
     fill="#58a6ff"
     stroke="#0d1117"
     stroke-width="3"/>
     
-    <path d="M 250 230 L 244.05 80.12 A 150 150 0 0 1 247.11 80.03 Z"
+    <path d="M 250 230 L 242.87 80.17 A 150 150 0 0 1 246.09 80.05 Z"
     fill="#f1e05a"
     stroke="#0d1117"
     stroke-width="3"/>
     
-    <path d="M 250 230 L 247.11 80.03 A 150 150 0 0 1 248.31 80.01 Z"
+    <path d="M 250 230 L 246.09 80.05 A 150 150 0 0 1 248.06 80.01 Z"
     fill="#3178c6"
     stroke="#0d1117"
     stroke-width="3"/>
     
-    <path d="M 250 230 L 248.31 80.01 A 150 150 0 0 1 249.26 80.00 Z"
+    <path d="M 250 230 L 248.06 80.01 A 150 150 0 0 1 249.26 80.00 Z"
     fill="#e34c26"
     stroke="#0d1117"
     stroke-width="3"/>
@@ -56,7 +56,7 @@ Top Languages
     font-size="17"
     font-weight="bold"
     fill="white">
-    99.4%
+    99.2%
     </text>
     
     <rect x="500" y="158"
@@ -89,7 +89,7 @@ Top Languages
     font-family="Arial"
     font-size="17"
     fill="#c9d1d9">
-    CSS
+    HTML
     </text>
 
     <text x="735" y="221"
@@ -98,7 +98,7 @@ Top Languages
     font-size="17"
     font-weight="bold"
     fill="white">
-    0.1%
+    0.2%
     </text>
     
     <rect x="500" y="254"
@@ -110,7 +110,7 @@ Top Languages
     font-family="Arial"
     font-size="17"
     fill="#c9d1d9">
-    HTML
+    CSS
     </text>
 
     <text x="735" y="269"

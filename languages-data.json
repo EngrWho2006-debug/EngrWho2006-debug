@@ -199,7 +199,7 @@
             "languages": {
               "edges": [
                 {
-                  "size": 1403,
+                  "size": 4146,
                   "node": {
                     "name": "Python"
                   }
@@ -211,7 +211,7 @@
             "languages": {
               "edges": [
                 {
-                  "size": 10775,
+                  "size": 11847,
                   "node": {
                     "name": "Python"
                   }
@@ -250,6 +250,18 @@
                   "size": 21193676,
                   "node": {
                     "name": "Jupyter Notebook"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "languages": {
+              "edges": [
+                {
+                  "size": 23208,
+                  "node": {
+                    "name": "HTML"
                   }
                 }
               ]
