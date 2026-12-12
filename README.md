@@ -12,7 +12,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Code+with+curiosity.+Build+with+purpose." alt="Typing SVG" />
 </p>
 
----
+🌈━━━━━━━━━━━━━━━━━━━━━━━━━━━━🌈
 
 ##### Introduction
 
