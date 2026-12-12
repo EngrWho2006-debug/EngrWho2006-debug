@@ -162,16 +162,16 @@ CHAYA is my experiment in turning that curiosity into a real project.
 <!-- PROJECTS START -->
 ## My Projects
 
+- **[The-Long-Road](https://github.com/EngrWho2006-debug/The-Long-Road)** - The Long Road is a short, narrative browser game about growing up, told from the saddle of a bicycle.
 - **[Chaya](https://github.com/EngrWho2006-debug/Chaya)** - A new programming language which is easier than Python
 - **[BRISC-XAI-Brain-Tumor](https://github.com/EngrWho2006-debug/BRISC-XAI-Brain-Tumor)** - Comparative study of RepViT, ConvNeXt V2 and MobileNetV4 for 4-class brain tumor MRI classification on BRISC 2025, using leakage-aware splits, 3-seed evaluation and Grad-CAM explainability.
-- **[EngrWho2006-debug](https://github.com/EngrWho2006-debug/EngrWho2006-debug)** - Self intro
-- **[LeetCode-Solutions](https://github.com/EngrWho2006-debug/LeetCode-Solutions)** - LeetCode Solution
+- **[EngrWho2006-debug](https://github.com/EngrWho2006-debug/EngrWho2006-debug)** - No description
+- **[LeetCode-Solutions](https://github.com/EngrWho2006-debug/LeetCode-Solutions)** - No description
 - **[minimal-habit-tracker](https://github.com/EngrWho2006-debug/minimal-habit-tracker)** - A minimal and responsive habit tracker built with HTML, CSS and JavaScript
 - **[PRODIGY_WD_02](https://github.com/EngrWho2006-debug/PRODIGY_WD_02)** - A mini stopwatch web application
 - **[PRODIGY_WD_01](https://github.com/EngrWho2006-debug/PRODIGY_WD_01)** - A responsive landing page project
 - **[PRODIGY_WD_03](https://github.com/EngrWho2006-debug/PRODIGY_WD_03)** - A simple tic tac toe game
 - **[E--commerce-Shopping-Cart-app](https://github.com/EngrWho2006-debug/E--commerce-Shopping-Cart-app)** - An online shopping app
-- **[Calendar-and-Reminder-App](https://github.com/EngrWho2006-debug/Calendar-and-Reminder-App)** - A small reminder app
 
 <!-- PROJECTS END -->
 
