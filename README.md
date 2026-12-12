@@ -1,8 +1,7 @@
 ## Hi there 👋 Engr. Who here!
 
-<p align="center">
-  <img src="https://github.com/EngrWho2006-debug.png" width="100" alt="Pragya's Profile"/>
-</p>
+<!-- ASCII-START -->
+<!-- ASCII-END -->
 
 <h3 align="center">
   ✨ Welcome to my GitHub ✨
