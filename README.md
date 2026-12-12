@@ -1,7 +1,7 @@
 ## Hi there 👋 Engr. Who here!
 
 <p align="center">
-  <img src="ascii-avatar.png" width="600" alt="ASCII avatar" />
+  <img src="ascii-avatar.gif" width="600" alt="ASCII avatar" />
 </p>
 
 <h3 align="center">
