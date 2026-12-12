@@ -1,25 +1,37 @@
-import os, re, requests
+import os, requests
 from io import BytesIO
-from PIL import Image, ImageOps
+from PIL import Image, ImageDraw, ImageFont, ImageOps, ImageEnhance
 
 USER = os.environ["GH_USER"]
-WIDTH = 70
-CHARS = "@%#*+=-:. "  # dark -> light
+COLS = 90          # zyada = zyada detail
+FONT_SIZE = 12
+CHARS = " .:-=+*#%@"   # dark -> bright (dark background ke liye)
+BG = (13, 17, 23)      # GitHub dark color
 
-img = Image.open(BytesIO(requests.get(f"https://github.com/{USER}.png?size=400").content))
-img = ImageOps.autocontrast(img.convert("L"))
+img = Image.open(BytesIO(
+    requests.get(f"https://github.com/{USER}.png?size=400", timeout=30).content
+)).convert("RGB")
 
-# characters taller than wide, so squash height
-h = int(img.height / img.width * WIDTH * 0.5)
-img = img.resize((WIDTH, h))
+try:
+    font = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf", FONT_SIZE)
+except OSError:
+    font = ImageFont.load_default()
 
-lines = []
-for y in range(h):
-    row = "".join(CHARS[img.getpixel((x, y)) * (len(CHARS) - 1) // 255] for x in range(WIDTH))
-    lines.append(row.rstrip())
-art = "\n".join(lines)
+cw = max(1, int(font.getlength("M")))   # character width
+ch = FONT_SIZE + 2                      # character height
+rows = int(img.height / img.width * COLS * cw / ch)
 
-block = f"<!-- ASCII-START -->\n```\n{art}\n```\n<!-- ASCII-END -->"
-readme = open("README.md", encoding="utf-8").read()
-readme = re.sub(r"<!-- ASCII-START -->.*?<!-- ASCII-END -->", lambda m: block, readme, flags=re.S)
-open("README.md", "w", encoding="utf-8").write(readme)
+small = img.resize((COLS, rows))
+small = ImageEnhance.Color(small).enhance(1.4)       # colors thode vivid
+small = ImageEnhance.Brightness(small).enhance(1.15)
+gray = ImageOps.autocontrast(small.convert("L"))
+
+out = Image.new("RGB", (COLS * cw, rows * ch), BG)
+d = ImageDraw.Draw(out)
+for y in range(rows):
+    for x in range(COLS):
+        c = CHARS[gray.getpixel((x, y)) * (len(CHARS) - 1) // 255]
+        if c != " ":
+            d.text((x * cw, y * ch), c, font=font, fill=small.getpixel((x, y)))
+
+out.save("ascii-avatar.png")
