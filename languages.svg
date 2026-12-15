@@ -13,12 +13,12 @@ fill="white">
 Top Languages
 </text>
 
-    <path d="M 250 230 L 250.00 80.00 A 150 150 0 1 1 242.87 80.17 Z"
+    <path d="M 250 230 L 250.00 80.00 A 150 150 0 1 1 242.80 80.17 Z"
     fill="#58a6ff"
     stroke="#0d1117"
     stroke-width="3"/>
     
-    <path d="M 250 230 L 242.87 80.17 A 150 150 0 0 1 246.09 80.05 Z"
+    <path d="M 250 230 L 242.80 80.17 A 150 150 0 0 1 246.09 80.05 Z"
     fill="#f1e05a"
     stroke="#0d1117"
     stroke-width="3"/>
