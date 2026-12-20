@@ -162,6 +162,7 @@ CHAYA is my experiment in turning that curiosity into a real project.
 <!-- PROJECTS START -->
 ## My Projects
 
+- **[Customer-Sentiment-Analysis](https://github.com/EngrWho2006-debug/Customer-Sentiment-Analysis)** - AI-Based Customer Feedback Sentiment Analysis using Python, NLP, TF-IDF, Logistic Regression and Streamlit.
 - **[The-Long-Road](https://github.com/EngrWho2006-debug/The-Long-Road)** - The Long Road is a short, narrative browser game about growing up, told from the saddle of a bicycle.
 - **[Chaya](https://github.com/EngrWho2006-debug/Chaya)** - A new programming language which is easier than Python
 - **[BRISC-XAI-Brain-Tumor](https://github.com/EngrWho2006-debug/BRISC-XAI-Brain-Tumor)** - Comparative study of RepViT, ConvNeXt V2 and MobileNetV4 for 4-class brain tumor MRI classification on BRISC 2025, using leakage-aware splits, 3-seed evaluation and Grad-CAM explainability.
@@ -171,7 +172,6 @@ CHAYA is my experiment in turning that curiosity into a real project.
 - **[PRODIGY_WD_02](https://github.com/EngrWho2006-debug/PRODIGY_WD_02)** - A mini stopwatch web application
 - **[PRODIGY_WD_01](https://github.com/EngrWho2006-debug/PRODIGY_WD_01)** - A responsive landing page project
 - **[PRODIGY_WD_03](https://github.com/EngrWho2006-debug/PRODIGY_WD_03)** - A simple tic tac toe game
-- **[E--commerce-Shopping-Cart-app](https://github.com/EngrWho2006-debug/E--commerce-Shopping-Cart-app)** - An online shopping app
 
 <!-- PROJECTS END -->
 
