@@ -275,6 +275,39 @@ CHAYA is my experiment in turning that curiosity into a real project.
 
 ---
 
+###### Social and Community
+
+<p align="center">
+
+<a href="https://www.instagram.com/engr.who/" target="_blank">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+</a>
+
+<a href="https://x.com/engrwho16/" target="_blank">
+  <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
+</a>
+
+<a href="https://www.pinterest.com/engrwho/" target="_blank">
+  <img src="https://img.shields.io/badge/Pinterest-BD081C?style=for-the-badge&logo=pinterest&logoColor=white" alt="Pinterest"/>
+</a>
+
+<a href="https://@engrwho.substack.com/" target="_blank">
+  <img src="https://img.shields.io/badge/Substack-FF6719?style=for-the-badge&logo=substack&logoColor=white" alt="Substack"/>
+</a>
+
+<a href="https://medium.com/@engr.who/" target="_blank">
+  <img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/>
+</a>
+
+<a href="https://www.youtube.com/@EngrWho/" target="_blank">
+  <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
+</a>
+
+  
+</p>  
+
+---
+
 ##### Quotes
 
 <p align="center">
