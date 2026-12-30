@@ -240,6 +240,10 @@ CHAYA is my experiment in turning that curiosity into a real project.
   <img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"/>
 </a>
 
+<a href="https://codeforces.com/profile/engr_who/" target="_blank">
+  <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/>
+</a>
+
 
 </p>
 
