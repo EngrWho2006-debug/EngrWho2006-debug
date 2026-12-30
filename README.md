@@ -248,6 +248,10 @@ CHAYA is my experiment in turning that curiosity into a real project.
   <img src="https://img.shields.io/badge/Cod%C3%A9dex-8B5CF6?style=for-the-badge&logo=code&logoColor=white" alt="Codédex"/>
 </a>
 
+<a href="https://checkio.org/user/engr.who/" target="_blank">
+  <img src="https://img.shields.io/badge/CheckiO-7B68EE?style=for-the-badge&logo=python&logoColor=white" alt="CheckiO"/>
+</a>
+
 
 </p>
 
