@@ -267,6 +267,10 @@ CHAYA is my experiment in turning that curiosity into a real project.
   <img src="https://img.shields.io/badge/Duolingo-58CC02?style=for-the-badge&logo=duolingo&logoColor=white" alt="Duolingo"/>
 </a>
 
+<a href="https://www.chess.com/member/pragya_s16/" target="_blank">
+  <img src="https://img.shields.io/badge/Chess.com-81B64C?style=for-the-badge&logo=chessdotcom&logoColor=white" alt="Chess.com"/>
+</a>
+
 </p>
 
 ---
