@@ -259,6 +259,18 @@ CHAYA is my experiment in turning that curiosity into a real project.
 
 ---
 
+###### Learning and Games
+
+<p align="center">
+
+<a href="https://www.duolingo.com/profile/EngrWho/" target="_blank">
+  <img src="https://img.shields.io/badge/Duolingo-58CC02?style=for-the-badge&logo=duolingo&logoColor=white" alt="Duolingo"/>
+</a>
+
+</p>
+
+---
+
 ##### Quotes
 
 <p align="center">
