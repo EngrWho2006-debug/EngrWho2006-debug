@@ -244,6 +244,10 @@ CHAYA is my experiment in turning that curiosity into a real project.
   <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/>
 </a>
 
+<a href="https://www.codedex.io/@PragyaSingh/" target="_blank">
+  <img src="https://img.shields.io/badge/Cod%C3%A9dex-8B5CF6?style=for-the-badge&logo=code&logoColor=white" alt="Codédex"/>
+</a>
+
 
 </p>
 
