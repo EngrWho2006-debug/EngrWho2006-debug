@@ -162,6 +162,7 @@ CHAYA is my experiment in turning that curiosity into a real project.
 <!-- PROJECTS START -->
 ## My Projects
 
+- **[IntelliServe](https://github.com/EngrWho2006-debug/IntelliServe)** - An AI-Powered Customer Service and Business Intelligence Platform 
 - **[Customer-Sentiment-Analysis](https://github.com/EngrWho2006-debug/Customer-Sentiment-Analysis)** - AI-Based Customer Feedback Sentiment Analysis using Python, NLP, TF-IDF, Logistic Regression and Streamlit.
 - **[The-Long-Road](https://github.com/EngrWho2006-debug/The-Long-Road)** - The Long Road is a short, narrative browser game about growing up, told from the saddle of a bicycle.
 - **[Chaya](https://github.com/EngrWho2006-debug/Chaya)** - A new programming language which is easier than Python
@@ -171,7 +172,6 @@ CHAYA is my experiment in turning that curiosity into a real project.
 - **[minimal-habit-tracker](https://github.com/EngrWho2006-debug/minimal-habit-tracker)** - A minimal and responsive habit tracker built with HTML, CSS and JavaScript
 - **[PRODIGY_WD_02](https://github.com/EngrWho2006-debug/PRODIGY_WD_02)** - A mini stopwatch web application
 - **[PRODIGY_WD_01](https://github.com/EngrWho2006-debug/PRODIGY_WD_01)** - A responsive landing page project
-- **[PRODIGY_WD_03](https://github.com/EngrWho2006-debug/PRODIGY_WD_03)** - A simple tic tac toe game
 
 <!-- PROJECTS END -->
 
