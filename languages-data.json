@@ -278,6 +278,36 @@
                 }
               ]
             }
+          },
+          {
+            "languages": {
+              "edges": [
+                {
+                  "size": 112917,
+                  "node": {
+                    "name": "JavaScript"
+                  }
+                },
+                {
+                  "size": 72650,
+                  "node": {
+                    "name": "Python"
+                  }
+                },
+                {
+                  "size": 1550,
+                  "node": {
+                    "name": "HTML"
+                  }
+                },
+                {
+                  "size": 1540,
+                  "node": {
+                    "name": "CSS"
+                  }
+                }
+              ]
+            }
           }
         ]
       }
